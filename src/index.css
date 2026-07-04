@@ -1,0 +1,128 @@
+:root {
+  --text: #262122;
+  --bg: #cccccc;
+  --border: #a1a1a1;
+  --accent: #ef2a6c;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --transition-base: 0.4s ease-in-out;
+  --sans: 'Raleway', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 24px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #cccccc;
+    --link: #e8d75c;
+    --link-hover: #ef2a6c;
+    --bg: #262122;
+    --border: #181617;
+    --accent: #ef2a6c;
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 4rem;
+  margin: 2rem 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 1.5rem;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+a { 
+  color: var(--link);
+  transition: var(--transition-base);
+  text-decoration: none;
+}
+
+a:hover { color: var(--link-hover); }
+
+.hero { width:100%; }
+
+.hlist {
+  list-style: none;
+}
+
+.hlist-item {
+  position: relative;
+  display: inline-block;
+  padding-right: 1.5rem;
+}
+.hlist-item::after{
+  content:"";
+  display:block;
+  position: absolute;
+  right: 0.75rem;
+  transform: translateX(50%);
+  top: 45%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hlist-item:last-child {
+  padding-right: 0;
+}
+.hlist-item:last-child::after {
+  display: none;
+}
+
+.logo { 
+  margin: 0 auto;
+  max-width: 67%;
+  max-height: 42vh;
+}

@@ -1,0 +1,35 @@
+/* 1. Use a more intuitive box model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margins */
+* {
+  margin: 0;
+}
+
+/* 3. Improve text rendering */
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Make images easier to work with */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 6. Avoid text overflow issues */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 7. Create a root stacking context */
+#root, #__next {
+  isolation: isolate;
+}
