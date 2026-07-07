@@ -1,8 +1,10 @@
 :root {
   --text: #262122;
-  --bg: #cccccc;
+  --link: #ef2a6c;
+  --link-hover: #ef2a6c;
+  --bg: #cacaca;
   --border: #a1a1a1;
-  --accent: #ef2a6c;
+  --accent: #e8d75c;
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
@@ -27,7 +29,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #cccccc;
+    --text: #cacaca;
     --link: #e8d75c;
     --link-hover: #ef2a6c;
     --bg: #262122;
@@ -88,7 +90,10 @@ a {
   text-decoration: none;
 }
 
-a:hover { color: var(--link-hover); }
+a:hover { 
+  color: var(--link-hover); 
+  text-decoration: underline;
+}
 
 .hero { width:100%; }
 
@@ -127,3 +132,6 @@ a:hover { color: var(--link-hover); }
   max-width: 67%;
   max-height: 42vh;
 }
+
+.logo-a { fill: var(--link); }
+.logo-c { fill: var(--text); }
